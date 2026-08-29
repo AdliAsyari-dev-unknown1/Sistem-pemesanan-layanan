@@ -6,7 +6,6 @@
 
 <div class="max-w-2xl">
 
-```
 {{-- Header --}}
 <div class="mb-6">
     <h1 class="text-2xl font-bold text-gray-900">
@@ -222,8 +221,6 @@
     </form>
 
 </div>
-```
-
 </div>
 
 @endsection

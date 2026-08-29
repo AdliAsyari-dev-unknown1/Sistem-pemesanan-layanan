@@ -5,8 +5,8 @@
 @section('content')
 
     <!-- Header Dashboard -->
-    <div class="mb-8">
-        <h1 class="text-3xl font-bold text-gray-900">
+    <div class="mb-6 sm:mb-8">
+        <h1 class="text-2xl sm:text-3xl font-bold text-gray-900">
             Dashboard
         </h1>
 
@@ -17,10 +17,10 @@
 
 
     <!-- Statistik Utama -->
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-5">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5 mb-5">
 
         <!-- Total Layanan -->
-        <div class="bg-white border border-gray-200 rounded-lg p-6">
+        <div class="bg-white border border-gray-200 rounded-lg p-5 sm:p-6">
 
             <p class="text-xs font-semibold text-gray-500 uppercase tracking-wide">
                 Total Layanan
@@ -38,7 +38,7 @@
 
 
         <!-- Total Pelanggan -->
-        <div class="bg-white border border-gray-200 rounded-lg p-6">
+        <div class="bg-white border border-gray-200 rounded-lg p-5 sm:p-6">
 
             <p class="text-xs font-semibold text-gray-500 uppercase tracking-wide">
                 Total Pelanggan
@@ -56,7 +56,7 @@
 
 
         <!-- Total Pemesanan -->
-        <div class="bg-white border border-gray-200 rounded-lg p-6">
+        <div class="bg-white border border-gray-200 rounded-lg p-5 sm:p-6">
 
             <p class="text-xs font-semibold text-gray-500 uppercase tracking-wide">
                 Total Pesanan
@@ -76,12 +76,12 @@
 
 
     <!-- Status Pesanan -->
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-8">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5 mb-8">
 
         <!-- Pending -->
-        <div class="bg-white border border-gray-200 rounded-lg px-5 py-4 flex items-center justify-between">
+        <div class="bg-white border border-gray-200 rounded-lg px-5 py-4 flex items-center justify-between gap-4">
 
-            <div>
+            <div class="min-w-0">
                 <p class="text-sm font-semibold text-gray-900">
                     Pending
                 </p>
@@ -91,7 +91,7 @@
                 </p>
             </div>
 
-            <span class="px-3 py-1 bg-gray-100 rounded-full text-sm font-semibold text-gray-700">
+            <span class="shrink-0 px-3 py-1 bg-gray-100 rounded-full text-sm font-semibold text-gray-700">
                 {{ $pemesananMenunggu }}
             </span>
 
@@ -99,9 +99,9 @@
 
 
         <!-- Diproses -->
-        <div class="bg-white border border-gray-200 rounded-lg px-5 py-4 flex items-center justify-between">
+        <div class="bg-white border border-gray-200 rounded-lg px-5 py-4 flex items-center justify-between gap-4">
 
-            <div>
+            <div class="min-w-0">
                 <p class="text-sm font-semibold text-gray-900">
                     Diproses
                 </p>
@@ -111,31 +111,29 @@
                 </p>
             </div>
 
-           <span class="px-3 py-1 bg-gray-100 rounded-full text-sm font-semibold text-gray-700">
-    {{ $pemesananDiproses }}
-</span>
+            <span class="shrink-0 px-3 py-1 bg-gray-100 rounded-full text-sm font-semibold text-gray-700">
+                {{ $pemesananDiproses }}
+            </span>
 
         </div>
 
 
-       <!-- Selesai -->
-<div class="bg-white border border-gray-200 rounded-lg px-5 py-4 flex items-center justify-between">
+        <!-- Selesai -->
+        <div class="bg-white border border-gray-200 rounded-lg px-5 py-4 flex items-center justify-between gap-4">
 
-    <div>
-        <p class="text-sm font-semibold text-gray-900">
-            Selesai
-        </p>
+            <div class="min-w-0">
+                <p class="text-sm font-semibold text-gray-900">
+                    Selesai
+                </p>
 
-        <p class="text-xs text-gray-500 mt-1">
-            Telah diselesaikan
-        </p>
-    </div>
+                <p class="text-xs text-gray-500 mt-1">
+                    Telah diselesaikan
+                </p>
+            </div>
 
-    <span class="px-3 py-1 bg-gray-100 rounded-full text-sm font-semibold text-gray-700">
-        {{ $pemesananSelesai }}
-    </span>
-
-</div>
+            <span class="shrink-0 px-3 py-1 bg-gray-100 rounded-full text-sm font-semibold text-gray-700">
+                {{ $pemesananSelesai }}
+            </span>
 
         </div>
 
@@ -146,9 +144,9 @@
     <div class="bg-white border border-gray-200 rounded-lg overflow-hidden">
 
         <!-- Header Card -->
-        <div class="px-6 py-4 border-b border-gray-200 flex items-center justify-between">
+        <div class="px-4 sm:px-6 py-4 border-b border-gray-200 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
 
-            <div>
+            <div class="min-w-0">
                 <h2 class="text-base font-semibold text-gray-900">
                     Pesanan terbaru
                 </h2>
@@ -160,7 +158,7 @@
 
             <a
                 href="/pemesanan"
-                class="px-4 py-2 text-sm font-medium border border-gray-300 rounded-lg hover:bg-gray-50 transition"
+                class="self-start sm:self-auto shrink-0 px-4 py-2 text-sm font-medium border border-gray-300 rounded-lg hover:bg-gray-50 transition"
             >
                 Lihat Semua
             </a>
@@ -169,31 +167,31 @@
 
 
         <!-- Table -->
-        <div class="overflow-x-auto">
+        <div class="w-full overflow-x-auto">
 
-            <table class="w-full text-sm">
+            <table class="min-w-[650px] w-full text-sm">
 
                 <thead class="bg-gray-50">
 
                     <tr class="border-b border-gray-200">
 
-                        <th class="px-6 py-3 text-left text-xs font-semibold text-gray-500 uppercase">
+                        <th class="px-4 sm:px-6 py-3 text-left text-xs font-semibold text-gray-500 uppercase">
                             ID
                         </th>
 
-                        <th class="px-6 py-3 text-left text-xs font-semibold text-gray-500 uppercase">
+                        <th class="px-4 sm:px-6 py-3 text-left text-xs font-semibold text-gray-500 uppercase">
                             Pelanggan
                         </th>
 
-                        <th class="px-6 py-3 text-left text-xs font-semibold text-gray-500 uppercase">
+                        <th class="px-4 sm:px-6 py-3 text-left text-xs font-semibold text-gray-500 uppercase">
                             Layanan
                         </th>
 
-                        <th class="px-6 py-3 text-left text-xs font-semibold text-gray-500 uppercase">
+                        <th class="px-4 sm:px-6 py-3 text-left text-xs font-semibold text-gray-500 uppercase">
                             Tanggal
                         </th>
 
-                        <th class="px-6 py-3 text-left text-xs font-semibold text-gray-500 uppercase">
+                        <th class="px-4 sm:px-6 py-3 text-left text-xs font-semibold text-gray-500 uppercase">
                             Status
                         </th>
 
@@ -208,23 +206,23 @@
 
                         <tr class="hover:bg-gray-50">
 
-                            <td class="px-6 py-4 font-medium text-gray-900">
+                            <td class="px-4 sm:px-6 py-4 font-medium text-gray-900 whitespace-nowrap">
                                 #{{ str_pad($pemesanan->id, 3, '0', STR_PAD_LEFT) }}
                             </td>
 
-                            <td class="px-6 py-4 text-gray-700">
+                            <td class="px-4 sm:px-6 py-4 text-gray-700 whitespace-nowrap">
                                 {{ $pemesanan->pelanggan->nama }}
                             </td>
 
-                            <td class="px-6 py-4 text-gray-700">
+                            <td class="px-4 sm:px-6 py-4 text-gray-700 whitespace-nowrap">
                                 {{ $pemesanan->layanan->nama }}
                             </td>
 
-                            <td class="px-6 py-4 text-gray-500">
+                            <td class="px-4 sm:px-6 py-4 text-gray-500 whitespace-nowrap">
                                 {{ $pemesanan->tanggal }}
                             </td>
 
-                            <td class="px-6 py-4">
+                            <td class="px-4 sm:px-6 py-4 whitespace-nowrap">
 
                                 @if ($pemesanan->status === 'Menunggu')
 
@@ -265,7 +263,6 @@
                                 class="px-6 py-10 text-center text-sm text-gray-500"
                             >
                                 Belum ada pemesanan.
-
                             </td>
 
                         </tr>

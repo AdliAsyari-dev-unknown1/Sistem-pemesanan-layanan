@@ -6,7 +6,6 @@
 
 <div class="space-y-6">
 
-```
 {{-- Header halaman --}}
 <div class="flex items-center justify-between">
 
@@ -202,7 +201,6 @@
     @endif
 
 </div>
-```
 
 </div>
 

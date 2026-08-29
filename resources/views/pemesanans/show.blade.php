@@ -6,7 +6,6 @@
 
 <div class="max-w-3xl">
 
-```
 {{-- Header --}}
 <div class="flex items-center justify-between mb-6">
 
@@ -274,7 +273,6 @@
     </a>
 
 </div>
-```
 
 </div>
 
