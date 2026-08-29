@@ -1,0 +1,40 @@
+<mxfile host="Electron" agent="Gemini">
+  <diagram id="erd-dokumen-03" name="ERD Skema Database - Dokumen 03">
+    <mxGraphModel dx="1269" dy="674" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ent_users_header" parent="1" style="swipeable=0;html=1;shape=mxgraph.bootstrap.rrect;rSize=5;fillColor=#1B365D;strokeColor=#1B365D;fontColor=#ffffff;fontStyle=1;align=center;verticalAlign=middle;" value="USERS" vertex="1">
+          <mxGeometry height="35" width="250" x="80" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_users_body" parent="1" style="text;html=1;strokeColor=#1B365D;fillColor=#F4F6F9;align=left;verticalAlign=top;spacingLeft=10;spacingTop=5;fontFamily=Consolas;fontSize=11;" value="PK  id                 : BIGINT&#xa;      name               : VARCHAR(255)&#xa;      email              : VARCHAR(255)&#xa;      email_verified_at  : TIMESTAMP&#xa;      password           : VARCHAR(255)&#xa;      remember_token     : VARCHAR(100)&#xa;      created_at         : TIMESTAMP&#xa;      updated_at         : TIMESTAMP" vertex="1">
+          <mxGeometry height="150" width="250" x="80" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_pelanggans_header" parent="1" style="swipeable=0;html=1;shape=mxgraph.bootstrap.rrect;rSize=5;fillColor=#1B365D;strokeColor=#1B365D;fontColor=#ffffff;fontStyle=1;align=center;verticalAlign=middle;" value="PELANGGANS" vertex="1">
+          <mxGeometry height="35" width="250" x="450" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_pelanggans_body" parent="1" style="text;html=1;strokeColor=#1B365D;fillColor=#F4F6F9;align=left;verticalAlign=top;spacingLeft=10;spacingTop=5;fontFamily=Consolas;fontSize=11;" value="PK  id         : BIGINT&#xa;      nama       : VARCHAR(255)&#xa;      email      : VARCHAR(255)&#xa;      telepon    : VARCHAR(20)&#xa;      alamat     : TEXT&#xa;      created_at : TIMESTAMP&#xa;      updated_at : TIMESTAMP" vertex="1">
+          <mxGeometry height="135" width="250" x="450" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_pemesanans_header" parent="1" style="swipeable=0;html=1;shape=mxgraph.bootstrap.rrect;rSize=5;fillColor=#2B547E;strokeColor=#2B547E;fontColor=#ffffff;fontStyle=1;align=center;verticalAlign=middle;" value="PEMESANANS" vertex="1">
+          <mxGeometry height="35" width="250" x="450" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_pemesanans_body" parent="1" style="text;html=1;strokeColor=#2B547E;fillColor=#EBF3FA;align=left;verticalAlign=top;spacingLeft=10;spacingTop=5;fontFamily=Consolas;fontSize=11;" value="PK  id                : BIGINT&#xa;FK  pelanggan_id      : BIGINT&#xa;FK  layanan_id        : BIGINT&#xa;      tanggal_pemesanan : DATE&#xa;      status            : VARCHAR(50)&#xa;      catatan           : TEXT&#xa;      created_at        : TIMESTAMP&#xa;      updated_at        : TIMESTAMP" vertex="1">
+          <mxGeometry height="150" width="250" x="450" y="375" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_layanans_header" parent="1" style="swipeable=0;html=1;shape=mxgraph.bootstrap.rrect;rSize=5;fillColor=#1B365D;strokeColor=#1B365D;fontColor=#ffffff;fontStyle=1;align=center;verticalAlign=middle;" value="LAYANANS" vertex="1">
+          <mxGeometry height="35" width="250" x="450" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="ent_layanans_body" parent="1" style="text;html=1;strokeColor=#1B365D;fillColor=#F4F6F9;align=left;verticalAlign=top;spacingLeft=10;spacingTop=5;fontFamily=Consolas;fontSize=11;" value="PK  id         : BIGINT&#xa;      nama       : VARCHAR(255)&#xa;      deskripsi  : TEXT&#xa;      harga      : DECIMAL(10,2)&#xa;      status     : BOOLEAN&#xa;      created_at : TIMESTAMP&#xa;      updated_at : TIMESTAMP" vertex="1">
+          <mxGeometry height="135" width="250" x="450" y="635" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_pelanggans_pemesanans" edge="1" parent="1" source="ent_pelanggans_body" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=ERmany;startArrow=ERone;endSize=8;startSize=8;strokeColor=#1B365D;strokeWidth=2;fontStyle=1;fontSize=11;labelBackgroundColor=#ffffff;" target="ent_pemesanans_header" value="1 : N">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_layanans_pemesanans" edge="1" parent="1" source="ent_layanans_header" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=ERmany;startArrow=ERone;endSize=8;startSize=8;strokeColor=#1B365D;strokeWidth=2;fontStyle=1;fontSize=11;labelBackgroundColor=#ffffff;" target="ent_pemesanans_body" value="1 : N">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
